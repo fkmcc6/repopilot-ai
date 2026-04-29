@@ -3,7 +3,6 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from pathlib import Path
 
-
 DEFAULT_INCLUDE_SUFFIXES = {
     ".py",
     ".js",
